@@ -1,16 +1,24 @@
 ### Shariq Ansari
-IT Operations Administrator at Codis, London — Microsoft 365, Azure, Azure Virtual Desktop, and Intune.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/shariq-ansari-91a7b3aa/)
+IT Operations Administrator in London. I run and improve Microsoft 365, Azure, Azure Virtual Desktop, Intune and Windows Server environments.
 
-Day-to-day: infrastructure troubleshooting, identity and access management, endpoint management, and supporting the IaC workflows our dev team builds.
+[LinkedIn](https://www.linkedin.com/in/shariq-ansari-91a7b3aa/)
 
-**📓 [Troubleshooting Walkthroughs](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs)** — 17 real infrastructure problems I've diagnosed and fixed, written up with the actual dead ends and root causes, not just the fix.
+#### Selected projects
 
-#### Core areas
-- **Microsoft 365 & Entra ID** — identity, guest access and B2B, licensing, Conditional Access
-- **Azure** — VMs, Azure Virtual Desktop, Automation Accounts, subscription/billing administration
-- **Microsoft Intune** — device compliance, app deployment and supersedence, Windows Hello/BitLocker policy
-- **Windows Server & networking** — RDS, firewalls, VPNs
-- **Sage 200 hosting** — client installs on Windows Server, multi-user access via RDP for customer teams
-- **Scripting** — PowerShell, Azure CLI
+- **[RD Gateway without a domain](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/23-standalone-rd-gateway-workgroup.md)**: one HTTPS entry point to private-only servers, with each user group limited to its own server.
+- **[VM patch window automation](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/05-vm-patch-window-automation.md)**: Azure Automation runbooks driven by Resource Graph, and the silent failures I had to find and fix.
+- **[Email signature migration](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/21-signature-service-to-transport-rules.md)**: a paid service replaced with native Exchange Online rules.
+- **[Azure monitoring dashboard](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/22-browser-memory-second-screen-dashboard.md)**: 13 live tiles across all subscriptions, generated from a script.
+
+#### Troubleshooting
+
+I also write up the harder problems I diagnose, including the dead ends and root causes. Start with [the RDP logon hang after a security update](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/20-rds-hang-after-security-update.md), or [see them all](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs#troubleshooting-cases).
+
+#### What I work with
+
+- **Cloud:** Azure VMs, Azure Virtual Desktop, Automation, Resource Graph, billing and subscriptions
+- **Microsoft 365:** Entra ID, Exchange Online, Intune, licensing
+- **Servers and networking:** Windows Server, Hyper-V, RDS, firewalls, VPNs
+- **Business applications:** Sage 200 hosting and multi-user access
+- **Scripting:** PowerShell, Azure CLI
