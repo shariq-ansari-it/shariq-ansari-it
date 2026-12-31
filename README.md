@@ -6,6 +6,7 @@ IT Operations Administrator in London. I run and improve Microsoft 365, Azure, A
 
 #### Selected projects
 
+- **[Mesh VPN rollout](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/26-mesh-vpn-replaces-p2s-gateway.md)**: replaced a broken Azure VPN gateway with NetBird, so each group reaches only its own servers, on only the ports it needs.
 - **[RD Gateway without a domain](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/23-standalone-rd-gateway-workgroup.md)**: one HTTPS entry point to private-only servers, with each user group limited to its own server.
 - **[VM patch window automation](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/05-vm-patch-window-automation.md)**: Azure Automation runbooks driven by Resource Graph, and the silent failures I had to find and fix.
 - **[Email signature migration](https://github.com/shariq-ansari-it/troubleshooting-walkthroughs/blob/main/walkthroughs/21-signature-service-to-transport-rules.md)**: a paid service replaced with native Exchange Online rules.
